@@ -30,3 +30,6 @@ python3 -m http.server 8000
 Then open http://localhost:8000
 
 Plain HTML, CSS and JavaScript — no build step. Hosted on GitHub Pages from the `main` branch.
+
+After changing a CSS or JS file, bump the `?v=` number on its links in `index.html` and `present.html`
+so browsers fetch the new file instead of a cached copy.
