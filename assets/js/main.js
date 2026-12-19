@@ -189,7 +189,6 @@
         btn.tabIndex = on ? 0 : -1;
       }
     });
-    $$("[data-nav]").forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("data-nav") === tab); });
     if (tab === "portfolio") layoutGrid(true);
     if (opts.scroll) scrollToTabs(opts.force);
   }
@@ -387,9 +386,6 @@
       }
       return;
     }
-
-    var nav = t.closest("[data-nav]");
-    if (nav) { e.preventDefault(); go(nav.getAttribute("data-nav"), true); return; }
 
     var certBtn = t.closest("[data-lightbox]");
     if (certBtn) {
