@@ -530,6 +530,9 @@ a.stack__icon:hover { background: var(--soft); }
 .m-shot { flex: none; scroll-snap-align: start; margin: 0; }
 .m-shot .card__phone { width: 210px; margin: 0; transform: none !important; border-width: 5px; border-radius: 26px; }
 .m-shot .card__phone img { border-radius: 20px; }
+/* Store listing images already include their own device frame */
+.is-store .card__phone, .is-store .m-shot .card__phone { border: 0; background: none; }
+.is-store .card__phone img { border-radius: inherit; }
 .m-shot figcaption { margin-top: 8px; text-align: center; font-size: 12px; font-weight: 600; color: rgba(0, 0, 0, .6); }
 .is-dark .m-shot figcaption { color: rgba(255, 255, 255, .75); }
 .m-board {
