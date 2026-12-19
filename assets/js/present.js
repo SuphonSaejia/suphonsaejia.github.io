@@ -157,6 +157,35 @@
       }).join("") + "</div>");
   }
 
+  function sideWork() {
+    var list = DATA.sideProjects || [];
+    if (!list.length) return null;
+    return slide("side", "Side projects and open source",
+      '<p class="eyebrow">Side projects &amp; open source</p>' +
+      '<h2 class="title">Built on my own time</h2>' +
+      '<div class="sides">' + list.map(function (s) {
+        var m = s.media || {};
+        var media = "";
+        if (m.type === "phones") {
+          media = m.screens.map(function (n, k) { return phone(n, s.title + " screen " + (k + 1)); }).join("");
+        } else if (m.type === "web") {
+          media = '<div class="swin"><div class="swin__bar"><i></i><i></i><i></i><span>' + esc(m.host) + "</span></div>" +
+            '<img src="' + img(m.shot) + '" alt="' + esc(s.title) + ' home page" decoding="async" /></div>';
+        } else if (m.type === "code") {
+          media = '<div class="swin swin--code"><div class="swin__head"><span>' + esc(m.file) + "</span><span>Dart</span></div>" +
+            '<pre class="code">' + m.code + "</pre></div>";
+        }
+        var link = (s.links || [])[0];
+        return '<article class="scard" style="--tint:' + s.tint + ";--dot:" + (s.accent || s.tint) + '">' +
+          '<div class="scard__media scard__media--' + m.type + '">' + media + '<span class="scard__pill">' + esc(s.label) + "</span></div>" +
+          '<div class="scard__body">' +
+            '<div class="scard__head">' + appIcon(s, 48) + "<div><h3>" + esc(s.title) + "</h3><p>" + esc(s.subtitle) + "</p></div></div>" +
+            '<ul class="pj__list">' + s.highlights.map(function (h) { return "<li>" + h + "</li>"; }).join("") + "</ul>" +
+            (link ? '<a class="scard__link" href="' + esc(link.url) + '" target="_blank" rel="noopener">' + icon("external") + esc(link.url.replace(/^https?:\/\//, "")) + "</a>" : "") +
+          "</div></article>";
+      }).join("") + "</div>");
+  }
+
   function skills() {
     return slide("skills", "Technical skills",
       '<p class="eyebrow">Skills</p>' +
@@ -218,8 +247,8 @@
   function buildSlides() {
     var list = [cover(), glance(), journey()];
     PROJECT_ORDER.map(byId).filter(Boolean).forEach(function (p) { list.push(projectSlide(p)); });
-    list.push(internal(), skills(), education(), thanks());
-    return list;
+    list.push(internal(), sideWork(), skills(), education(), thanks());
+    return list.filter(Boolean);
   }
 
   /* ---------------- Deck controller ---------------- */

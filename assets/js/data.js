@@ -210,6 +210,80 @@ window.PORTFOLIO = {
     }
   ],
 
+  // Side projects & open source — shown under the project grid and on one slide.
+  // media.type: "phones" (screens), "web" (shot + host) or "code" (file + highlighted code).
+  // accent: bullet colour on the slide when the tint is too pale.
+  sideProjects: [
+    {
+      id: "simwealth",
+      title: "SimWealth",
+      subtitle: "Personal finance coach app",
+      label: "Personal · iOS & Android",
+      tint: "#3157D5",
+      icon: "icon-simwealth",
+      media: { type: "phones", screens: ["simwealth-2", "simwealth-1", "simwealth-3"] },
+      summary:
+        "An income and expense tracker that scores your financial health and plans your savings goals — in Thai and English.",
+      highlights: [
+        "<b>Financial-health score</b> and savings goals you can simulate before you commit.",
+        "<b>On-device OCR</b> reads bank slips from the camera, gallery or share sheet — nothing is uploaded.",
+        "<b>Home-screen widgets</b> on iOS &amp; Android, daily reminders, Thai &amp; English."
+      ],
+      tags: ["Flutter", "Riverpod", "drift (SQLite)", "ML Kit OCR", "Firebase"]
+    },
+    {
+      id: "shipsheet",
+      title: "ShipSheet",
+      subtitle: "AI invoice-to-customs-data web app",
+      label: "Personal · Web app",
+      tint: "#E4E1FF",
+      accent: "#4F46E5",
+      icon: "icon-shipsheet",
+      media: { type: "web", shot: "shipsheet-1", host: "shipsheet.web.app" },
+      summary:
+        "Upload an invoice as a PDF or photo: AI reads every line, the app double-checks it, then exports Excel, CSV or TXT for a customs declaration.",
+      highlights: [
+        "<b>Gemini via Firebase AI Logic</b> — no API key in the browser; <b>App Check</b> guards every call.",
+        "<b>Auto-checks</b> quantity × price, totals, dates, HS codes, unit and country codes.",
+        "<b>Remote Config</b> swaps AI models and turns on maintenance mode without a redeploy."
+      ],
+      tags: ["Flutter Web", "Firebase", "Gemini", "App Check", "MVVM"],
+      links: [{ label: "shipsheet.web.app", url: "https://shipsheet.web.app" }]
+    },
+    {
+      id: "ohochat-address",
+      title: "ohochat_address",
+      subtitle: "Thai address package for Flutter",
+      label: "Open source · pub.dev",
+      tint: "#F0574F",
+      icon: "icon-oho",
+      media: {
+        type: "code",
+        file: "main.dart",
+        code:
+          '<span class="b">final</span> location = <span class="t">Location</span>();\n' +
+          '<span class="b">final</span> results = location.execute(\n' +
+          '  <span class="t">DatabaseSchemaQuery</span>(\n' +
+          '    <span class="k">postalCode</span>: <span class="n">10270</span>,\n' +
+          '    <span class="k">subDistrictName</span>: <span class="s">\'ปากน้ำ\'</span>,\n' +
+          '  ),\n' +
+          ');'
+      },
+      summary:
+        "A lightweight Dart package for looking up Thai provinces, districts, sub-districts and postcodes in mobile, web and desktop apps.",
+      highlights: [
+        "<b>160 / 160 pub points</b> — null-safe, WASM-ready, runs on every Flutter platform.",
+        "<b>Flexible queries</b> by postcode, name or official province, district and sub-district codes.",
+        "<b>Co-authored</b> at Oho and published under Oho Chat’s verified pub.dev publisher."
+      ],
+      tags: ["Dart", "Flutter package", "pub.dev", "Open source"],
+      links: [
+        { label: "pub.dev", url: "https://pub.dev/packages/ohochat_address" },
+        { label: "GitHub", url: "https://github.com/ohoexperience/dart_address", icon: "github" }
+      ]
+    }
+  ],
+
   experience: [
     {
       role: "Software Engineer II",

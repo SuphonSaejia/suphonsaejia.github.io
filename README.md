@@ -6,7 +6,7 @@ Live site: https://suphonsaejia.github.io/
 
 ## Edit content
 
-All projects, work experience and skills live in [`assets/js/data.js`](assets/js/data.js).
+All projects, side projects, work experience and skills live in [`assets/js/data.js`](assets/js/data.js).
 Images are in `assets/img/` — reference them by file name without `.jpg`.
 
 The profile header, About section and certificates are in [`index.html`](index.html).
