@@ -14,6 +14,7 @@ window.PORTFOLIO = {
       period: "2026 – Present",
       category: "Marketplace",
       tint: "#141414",
+      icon: "icon-fastwork",
       dark: true,
       code: true,
       summary:
@@ -40,6 +41,7 @@ window.PORTFOLIO = {
       period: "2022 – 2026",
       category: "SaaS · Chat",
       tint: "#F0574F",
+      icon: "icon-oho",
       summary:
         "One inbox for admin teams to answer customer chats from LINE, Facebook and other channels — faster replies, everything in one place.",
       highlights: [
@@ -67,6 +69,7 @@ window.PORTFOLIO = {
       period: "2021 – 2022",
       category: "Automotive · Finance",
       tint: "#FFC21A",
+      icon: "icon-go",
       summary:
         "A lifestyle app for Krungsri Auto customers, every car owner and anyone looking to buy a car in Thailand.",
       highlights: [
@@ -92,6 +95,7 @@ window.PORTFOLIO = {
       period: "2020 – 2021",
       category: "Fintech",
       tint: "#0F3C6E",
+      icon: "icon-gbwallet",
       dark: true,
       summary:
         "One e-wallet for every payment — transfers, top-ups, games, travel and promotions — built for the spending lifestyle of a new generation.",
@@ -118,6 +122,7 @@ window.PORTFOLIO = {
       period: "2020 – 2021",
       category: "E-commerce · BNPL",
       tint: "#F2264B",
+      icon: "icon-santapay",
       dark: true,
       summary:
         "SantaPay is a “Buy Now, Pay Later” (BNPL) shopping app — browse stores and products, then pay later.",

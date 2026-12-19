@@ -393,6 +393,7 @@ a.stack__icon:hover { background: var(--soft); }
 }
 .proj-chip:hover { background: var(--soft); }
 .proj-chip__dot { width: 24px; height: 24px; border-radius: 50%; background: var(--tint); }
+.proj-chip__dot.is-icon { border-radius: 7px; }
 .proj-chip .ic { width: 16px; height: 16px; color: var(--muted); }
 
 /* Skills */
@@ -505,6 +506,7 @@ a.stack__icon:hover { background: var(--soft); }
 }
 .m-top__title { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .m-top__dot { width: 34px; height: 34px; border-radius: 10px; background: var(--tint); flex: none; }
+.proj-chip__dot.is-icon, .m-top__dot.is-icon { object-fit: cover; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .08); }
 .m-top h2 { font-size: 18px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .m-top p { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .m-top__actions { display: flex; gap: 6px; flex: none; }

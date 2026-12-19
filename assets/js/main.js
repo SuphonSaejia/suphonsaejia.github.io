@@ -87,6 +87,12 @@
     grid.innerHTML = buckets.map(function (b) { return '<div class="masonry__col">' + b.join("") + "</div>"; }).join("");
   }
 
+  // App icon when we have one, otherwise a swatch in the app's main colour.
+  function appIcon(p, cls) {
+    if (p.icon) return '<img class="' + cls + ' is-icon" src="' + img(p.icon) + '" alt="" width="34" height="34" />';
+    return '<span class="' + cls + '"></span>';
+  }
+
   /* ---------------- Experience ---------------- */
 
   function xpThumb(x) {
@@ -129,7 +135,7 @@
         var p = byId(id);
         if (!p) return "";
         return '<button class="proj-chip" type="button" data-open-project="' + p.id + '" style="--tint:' + p.tint + '">' +
-          '<span class="proj-chip__dot"></span>' + esc(p.title) + icon("arrow") + "</button>";
+          appIcon(p, "proj-chip__dot") + esc(p.title) + icon("arrow") + "</button>";
       }).join("");
       return (
         '<li class="tl" id="xp-' + i + '">' +
@@ -262,7 +268,7 @@
 
     return (
       '<div class="m-top" style="--tint:' + p.tint + '">' +
-        '<div class="m-top__title"><span class="m-top__dot"></span><div><h2 id="modal-title">' + esc(p.title) + "</h2><p>" + esc(p.subtitle) + (p.period ? " · " + esc(p.period) : "") + "</p></div></div>" +
+        '<div class="m-top__title">' + appIcon(p, "m-top__dot") + '<div><h2 id="modal-title">' + esc(p.title) + "</h2><p>" + esc(p.subtitle) + (p.period ? " · " + esc(p.period) : "") + "</p></div></div>" +
         '<div class="m-top__actions">' +
           '<button class="icon-btn" type="button" data-modal-step="-1" aria-label="Previous project"' + (idx <= 0 ? " disabled" : "") + ">" + icon("left") + "</button>" +
           '<button class="icon-btn" type="button" data-modal-step="1" aria-label="Next project"' + (idx >= DATA.projects.length - 1 ? " disabled" : "") + ">" + icon("right") + "</button>" +
