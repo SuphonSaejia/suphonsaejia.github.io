@@ -16,18 +16,16 @@ window.PORTFOLIO = {
       tint: "#141414",
       icon: "icon-fastwork",
       dark: true,
-      code: true,
       summary:
         "Built the new Fastwork.com mobile application from the ground up and delivered the complete app within a 4-month timeline.",
       highlights: [
         "<b>End-to-end mobile development</b> — built the new Fastwork.com app from scratch and shipped it in <b>4 months</b>.",
-        "<b>Search &amp; Discovery</b> — high-performance Homepage and Storefront experiences: optimized UI rendering, list virtualization and state management for high-traffic customer journeys.",
-        "<b>Server-Driven UI</b> — architected <b>FastBrief</b>, a JSON-driven dynamic form engine so the server controls the UI without shipping a new app release."
+        "<b>Search &amp; Discovery</b> — high-performance Homepage and Storefront experiences: optimized UI rendering, list virtualization and state management for high-traffic customer journeys."
       ],
       screens: ["fw-1", "fw-2", "fw-3", "fw-4", "fw-5"],
       screenLabels: ["Explore", "Seller profile", "Service", "Post", "Search filter"],
       figma: "fw-figma",
-      tags: ["Flutter", "Server-Driven UI", "Search & Discovery", "List virtualization", "Performance"],
+      tags: ["Flutter", "Search & Discovery", "List virtualization", "State management", "Performance"],
       stores: {
         ios: "https://apps.apple.com/th/app/fastwork-com-portfolio-jobs/id6803826504",
         android: "https://play.google.com/store/apps/details?id=com.fastwork.pro"
@@ -44,16 +42,18 @@ window.PORTFOLIO = {
       category: "Marketplace",
       tint: "#0568FF",
       icon: "icon-fastwork-marketplace",
-      storeShots: true,
+      code: true,
       summary:
         "Fastwork's long-running freelance-hiring app, where clients search, chat with and pay verified freelancers across hundreds of service categories.",
       highlights: [
+        "<b>Server-Driven UI</b> — architected <b>FastBrief</b>, a JSON-driven dynamic form engine so the server controls the UI without shipping a new app release.",
         "<b>Modular architecture</b> — refactored a monolithic Flutter codebase into reusable packages with Dependency Injection.",
         "<b>Testing &amp; code quality</b> — set up unit testing for core packages and made legacy modules testable to reduce regressions."
       ],
-      screens: ["fwm-1", "fwm-2", "fwm-3", "fwm-4"],
-      screenLabels: ["AI Search", "Search results", "Join as a freelancer", "Chat & payment"],
-      tags: ["Flutter", "Modular packages", "Dependency Injection", "Unit testing", "Legacy refactor"],
+      screens: ["fwm-1", "fwm-2", "fwm-3", "fwm-4", "fwm-5"],
+      screenLabels: ["Home", "Search results", "Service", "FastBrief intro", "FastBrief form"],
+      figma: "fwm-figma",
+      tags: ["Flutter", "Server-Driven UI", "Modular packages", "Dependency Injection", "Unit testing"],
       stores: {
         ios: "https://apps.apple.com/th/app/fastwork-hire-freelancers/id1154830520",
         android: "https://play.google.com/store/apps/details?id=com.fastwork.app"

@@ -47,7 +47,7 @@
     var alts = shots.map(function (_, k) { return p.title + " screen " + (k + 1); });
     return (
       '<button class="card" type="button" data-open-project="' + p.id + '" style="--tint:' + p.tint + '">' +
-        '<div class="card__media' + (tall ? " card__media--tall" : "") + (p.storeShots ? " is-store" : "") + '">' +
+        '<div class="card__media' + (tall ? " card__media--tall" : "") + '">' +
           phones(shots, alts) +
           '<div class="card__badges">' +
             '<span class="pill">' + esc(p.category) + "</span>" +
@@ -277,7 +277,7 @@
       "</div>" +
       ((shots || board)
         ? '<div class="m-gallery-wrap">' +
-            '<div class="m-gallery' + (p.dark ? " is-dark" : "") + (p.storeShots ? " is-store" : "") + '" style="--tint:' + p.tint + '">' + shots + board + "</div>" +
+            '<div class="m-gallery' + (p.dark ? " is-dark" : "") + '" style="--tint:' + p.tint + '">' + shots + board + "</div>" +
             '<button class="m-gal-btn m-gal-btn--prev" type="button" data-gallery-step="-1" aria-label="Scroll screenshots left">' + icon("left") + "</button>" +
             '<button class="m-gal-btn m-gal-btn--next" type="button" data-gallery-step="1" aria-label="Scroll screenshots right">' + icon("right") + "</button>" +
           "</div>"
