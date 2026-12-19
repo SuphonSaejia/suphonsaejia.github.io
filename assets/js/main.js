@@ -3,7 +3,6 @@
 
   var DATA = window.PORTFOLIO || { projects: [], experience: [], skills: [] };
   var TABS = ["portfolio", "experience", "skills", "about"];
-  var EMAIL = "suphon.dev@gmail.com";
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -65,25 +64,11 @@
     );
   }
 
-  function codeCard() {
-    return (
-      '<button class="card card--code" type="button" data-open-project="fastwork">' +
-        '<pre class="code" aria-hidden="true">' + CODE_SNIPPET + "</pre>" +
-        '<div class="card__body">' +
-          '<div class="card__meta">Fastwork · Server-Driven UI</div>' +
-          '<div class="card__title">FastBrief engine</div>' +
-          '<div class="card__sub">JSON-driven dynamic forms — the server ships new UI without an app release.</div>' +
-        "</div>" +
-      "</button>"
-    );
-  }
-
   var gridCards = [];
   function buildCards() {
     gridCards = [];
     DATA.projects.forEach(function (p, i) {
       gridCards.push(projectCard(p, i));
-      if (p.code) gridCards.push(codeCard());
     });
   }
 
@@ -368,16 +353,6 @@
 
   /* ---------------- Global events ---------------- */
 
-  var toastTimer;
-  function toast(msg) {
-    var t = $("#toast");
-    if (!t) return;
-    t.textContent = msg;
-    t.classList.add("is-on");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { t.classList.remove("is-on"); }, 1800);
-  }
-
   document.addEventListener("click", function (e) {
     var t = e.target.closest ? e.target : e.target.parentElement;
     if (!t) return;
@@ -416,9 +391,6 @@
     var nav = t.closest("[data-nav]");
     if (nav) { e.preventDefault(); go(nav.getAttribute("data-nav"), true); return; }
 
-    var logo = t.closest(".rail__logo");
-    if (logo) { e.preventDefault(); go("portfolio"); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
-
     var certBtn = t.closest("[data-lightbox]");
     if (certBtn) {
       var lb = $("#lightbox"), stage = $("#lightbox-stage"), src = $(".cert__img", certBtn);
@@ -432,15 +404,6 @@
     if (t.closest("[data-lightbox-close]") || t.id === "lightbox") { var l = $("#lightbox"); if (l && l.open) l.close(); return; }
 
     if (t.closest("[data-dismiss-announce]")) { $("#announce").classList.add("is-hidden"); return; }
-
-    if (t.closest("[data-copy-email]")) {
-      var done = function () { toast("Email copied — " + EMAIL); };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(EMAIL).then(done, function () { location.href = "mailto:" + EMAIL; });
-      } else {
-        location.href = "mailto:" + EMAIL;
-      }
-    }
   });
 
   // Arrow-key navigation inside the tab list

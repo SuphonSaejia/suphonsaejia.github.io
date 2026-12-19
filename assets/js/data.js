@@ -183,6 +183,7 @@ window.PORTFOLIO = {
       company: "Changesea Pte. Ltd. (Fastwork)",
       period: "2026 – Present",
       initials: "fw",
+      photo: "team-fastwork",
       projects: ["fastwork"],
       bullets: [
         "Built the new <b>Fastwork.com</b> mobile app from the ground up, delivered within <b>4 months</b>.",

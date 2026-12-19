@@ -58,9 +58,6 @@
   <div class="app">
     <!-- Left rail (desktop) / bottom bar (mobile) -->
     <aside class="rail" aria-label="Main navigation">
-      <a class="rail__logo" href="#portfolio" aria-label="Home">
-        <span class="mono">SS</span>
-      </a>
       <nav class="rail__nav">
         <a class="rail__item" href="#portfolio" data-nav="portfolio"><svg class="ic"><use href="#i-grid"/></svg><span>Portfolio</span></a>
         <a class="rail__item" href="#experience" data-nav="experience"><svg class="ic"><use href="#i-briefcase"/></svg><span>Experience</span></a>
@@ -73,18 +70,6 @@
     </aside>
 
     <main class="shell" id="top">
-      <!-- Breadcrumb -->
-      <div class="crumbs">
-        <div class="crumbs__path">
-          <span class="mono mono--sm">SS</span>
-          <svg class="ic ic--xs"><use href="#i-right"/></svg>
-          <span>suphon</span>
-        </div>
-        <button class="icon-btn" type="button" data-copy-email aria-label="Copy email address" title="Copy email">
-          <svg class="ic"><use href="#i-mail"/></svg>
-        </button>
-      </div>
-
       <!-- Profile hero -->
       <section class="hero">
         <div class="identity">
@@ -92,7 +77,7 @@
             <img class="avatar" src="assets/img/avatar.jpg" alt="Suphon Saejia" width="88" height="88" />
             <div>
               <h1 class="name">Suphon Saejia</h1>
-              <p class="handle">@suphon.dev <span class="dot">•</span> <b>Mobile Developer</b> (Flutter)</p>
+              <p class="handle"><b>Mobile Developer</b> (Flutter)</p>
             </div>
           </div>
 
@@ -327,7 +312,6 @@
     <div class="lightbox__stage" id="lightbox-stage"></div>
   </dialog>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/js/data.js"></script>
   <script src="assets/js/main.js"></script>
