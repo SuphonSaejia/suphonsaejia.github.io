@@ -11,6 +11,16 @@ Images are in `assets/img/` — reference them by file name without `.jpg`.
 
 The profile header, About section and certificates are in [`index.html`](index.html).
 
+## Presentation mode
+
+[`present.html`](present.html) shows the portfolio as full-screen slides for interviews
+(https://suphonsaejia.github.io/present.html). Slides are built from the same `data.js`;
+the slide order and the fixed slides (cover, about, skills, education, contact) are in
+[`assets/js/present.js`](assets/js/present.js).
+
+Keys: → / Space next, ← back, F full screen, G all slides, Home / End first / last.
+Print the page (Save as PDF) to get one slide per page.
+
 ## Run locally
 
 ```bash
