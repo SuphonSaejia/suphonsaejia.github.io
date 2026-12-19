@@ -59,7 +59,7 @@
 
   /* ---------------- Slides ---------------- */
   function cover() {
-    var apps = DATA.projects.map(function (p) { return appIcon(p, 56); }).join("");
+    var apps = DATA.projects.filter(function (p) { return !p.personal; }).map(function (p) { return appIcon(p, 56); }).join("");
     return slide("cover", "Suphon Saejia — Mobile Developer (Flutter)",
       '<div class="cover__text">' +
         '<p class="eyebrow">Mobile Developer Portfolio</p>' +

@@ -225,6 +225,9 @@ b, strong { font-weight: 700; }
 .icard__body > p { margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--ink-2); }
 .icard .pj__tags { margin-top: 18px; }
 
+/* Link inside a sentence (e.g. a pub.dev package) */
+.inline-link { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
 /* ---------- Skills ---------- */
 .s-skills { padding: 88px 96px 96px; }
 .s-skills .title { margin-top: 14px; }

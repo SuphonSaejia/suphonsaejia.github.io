@@ -77,11 +77,12 @@ window.PORTFOLIO = {
         "<b>Real-time chat module</b> — worked with backend to optimize <b>WebSocket</b> connections and API payloads for lower latency and better sync.",
         "<b>Automated CI/CD</b> with <b>GitLab CI</b> and <b>Fastlane</b> for iOS and Android builds, enabling seamless OTA updates.",
         "<b>Stability</b> — used <b>Firebase Crashlytics</b> to find and fix rendering bottlenecks and crashes, significantly reducing crash rates.",
-        "<b>Modular Flutter libraries</b> published on <b>pub.dev</b> to standardize internal tooling and reuse code across projects."
+        "<b>Modular Flutter libraries</b> published on <b>pub.dev</b> to standardize internal tooling and reuse code across projects — e.g. <a class=\"inline-link\" href=\"https://pub.dev/packages/ohochat_address\" target=\"_blank\" rel=\"noopener\">ohochat_address</a>, a Thai address package with full 160/160 pub points."
       ],
       screens: ["oho-1", "oho-2", "oho-3", "oho-4"],
       figma: "oho-figma",
       tags: ["Flutter", "GetX", "Clean Architecture", "WebSocket", "GitLab CI", "Fastlane", "Crashlytics"],
+      links: [{ label: "ohochat_address on pub.dev", url: "https://pub.dev/packages/ohochat_address" }],
       stores: {
         ios: "https://apps.apple.com/us/app/oho-chat/id1584095110",
         android: "https://play.google.com/store/apps/details?id=com.boonmeelab.ohochat"
@@ -207,6 +208,64 @@ window.PORTFOLIO = {
       screens: ["logoliv-1", "logoliv-2", "logoliv-3"],
       figma: "logoliv-figma",
       tags: ["Flutter", "Custom UI components", "Editor"]
+    },
+
+    // Side projects: shown on the website only. "personal: true" keeps them out of present.html.
+    {
+      id: "simwealth",
+      title: "SimWealth",
+      subtitle: "Personal finance coach app",
+      company: "Side project",
+      role: "Flutter Developer",
+      period: "2026 – Present",
+      category: "Fintech",
+      tint: "#3157D5",
+      icon: "icon-simwealth",
+      personal: true,
+      summary:
+        "A calm money coach that scores your financial health, turns a monthly budget into what you can spend today, and plans your savings goals — in Thai and English.",
+      highlights: [
+        "<b>Financial-health score</b> from 0 to 100, built from savings rate, emergency-fund cover, spending discipline and debt, with tips to raise it.",
+        "<b>Goals you can simulate</b> — try a bigger monthly amount, a lump sum or another saving style before you commit.",
+        "<b>On-device slip OCR</b> with ML Kit reads bank-transfer slips from the camera, gallery or share sheet; nothing is uploaded and it works offline.",
+        "<b>Native features</b> — home-screen widgets and share extensions on iOS and Android, daily reminders and push announcements.",
+        "<b>Privacy by design</b> — the ledger stays on the device, and tests fail the build if analytics could carry money data."
+      ],
+      screens: ["sw-1", "sw-2", "sw-3", "sw-4", "sw-5", "sw-6"],
+      cardScreens: ["sw-1", "sw-6", "sw-4"],
+      screenLabels: ["Welcome", "Pick a goal", "Plan story", "Explore the plan", "Goals", "Goal detail"],
+      tags: ["Flutter", "Riverpod", "drift (SQLite)", "ML Kit OCR", "Home widgets", "Firebase"],
+      stores: {
+        ios: "https://apps.apple.com/th/app/simwealth/id6797268065",
+        android: "https://play.google.com/store/apps/details?id=com.simwealth.app"
+      },
+      links: [{ label: "simwealth.co", url: "https://simwealth.co/" }]
+    },
+    {
+      id: "shipsheet",
+      title: "ShipSheet",
+      subtitle: "AI invoice-to-customs-data web app",
+      company: "Side project",
+      role: "Solo Developer",
+      period: "2026",
+      category: "AI · Web app",
+      tint: "#E4E1FF",
+      icon: "icon-shipsheet",
+      personal: true,
+      web: true,
+      summary:
+        "A web app that turns supplier invoices — PDF or photo — into checked, ready-to-use data for import customs declarations.",
+      highlights: [
+        "<b>AI document reading</b> — Gemini through <b>Firebase AI Logic</b> reads the header and every line of an invoice.",
+        "<b>Secure by default</b> — no API key in the browser; <b>App Check</b> (reCAPTCHA Enterprise) rejects calls that don’t come from the site.",
+        "<b>Three layers of checks</b> — quantity × price and totals, the supplier’s past invoices, and customs codes such as 8-digit HS codes.",
+        "<b>Live operations</b> — <b>Remote Config</b> switches AI models with fallbacks and turns on a maintenance page without a redeploy.",
+        "<b>Ready to use</b> — copy each field into the declaration or export Excel, CSV or TXT; files stay in the browser and go to Gemini only to be read."
+      ],
+      screens: ["ship-1", "ship-2", "ship-3"],
+      screenLabels: ["Home", "How it works", "What it catches"],
+      tags: ["Flutter Web", "Firebase", "Gemini", "App Check", "Remote Config", "MVVM"],
+      links: [{ label: "shipsheet.web.app", url: "https://shipsheet.web.app" }]
     }
   ],
 
@@ -237,7 +296,7 @@ window.PORTFOLIO = {
         "Real-time chat module — optimized <b>WebSocket</b> connections and API payloads with the backend team.",
         "Automated <b>CI/CD</b> with <b>GitLab CI</b> + <b>Fastlane</b> for iOS and Android, plus OTA updates.",
         "Reduced crash rates using <b>Firebase Crashlytics</b> to fix rendering bottlenecks and stability issues.",
-        "Published modular <b>Flutter libraries on pub.dev</b> for internal tooling and code reuse."
+        "Published modular <b>Flutter libraries on pub.dev</b> for internal tooling and code reuse, such as <a class=\"inline-link\" href=\"https://pub.dev/packages/ohochat_address\" target=\"_blank\" rel=\"noopener\">ohochat_address</a>."
       ]
     },
     {

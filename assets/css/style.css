@@ -332,6 +332,32 @@ a.stack__icon:hover { background: var(--soft); }
 .code .c { color: #6a9955; }
 .code .n { color: #b5cea8; }
 
+/* Web project frame (card + modal) */
+.web-win {
+  position: relative; overflow: hidden; background: #fff;
+  border-radius: 10px 10px 0 0; box-shadow: 0 16px 30px -14px rgba(0, 0, 0, .45);
+}
+.web-win__bar {
+  display: flex; align-items: center; gap: 5px;
+  padding: 7px 10px; background: #f3f3f6; border-bottom: 1px solid #e6e6ec;
+}
+.web-win__bar i { width: 7px; height: 7px; border-radius: 50%; background: #d4d4d8; flex: none; }
+.web-win__bar span {
+  flex: 1; min-width: 0; margin-left: 6px; padding: 1px 8px; border-radius: 6px; background: #fff;
+  text-align: center; font-size: 10.5px; color: var(--muted);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.web-win img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.card__media--web { padding: 26px 16px 0; }
+.card__media--web .web-win { width: 100%; transform: translateY(6%); transition: transform .45s var(--ease); }
+.card:hover .card__media--web .web-win { transform: translateY(2%); }
+.m-shot--web .web-win { border-radius: 14px; }
+.m-shot--web .web-win img { height: 422px; width: auto; max-width: none; aspect-ratio: auto; }
+
+/* Link inside a sentence (e.g. a pub.dev package) */
+.inline-link { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.inline-link:hover { color: var(--accent); }
+
 /* Side column */
 .side { position: sticky; top: 76px; display: grid; gap: 14px; }
 .side__head { display: flex; align-items: baseline; justify-content: space-between; }
@@ -615,6 +641,7 @@ a.stack__icon:hover { background: var(--soft); }
   .phone { border-width: 4px; border-radius: 20px; }
   .phone img { border-radius: 16px; }
   .m-shot .card__phone { width: 170px; }
+  .m-shot--web .web-win img { height: 338px; }
   .m-board { height: 368px; }
   .m-body { padding: 20px 18px 24px; }
   .modal { width: 100vw; max-width: 100vw; max-height: 100vh; height: 100vh; border-radius: 0; margin: 0; }

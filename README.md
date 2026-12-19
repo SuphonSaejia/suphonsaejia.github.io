@@ -8,6 +8,8 @@ Live site: https://suphonsaejia.github.io/
 
 All projects, work experience and skills live in [`assets/js/data.js`](assets/js/data.js).
 Images are in `assets/img/` — reference them by file name without `.jpg`.
+Side projects carry `personal: true`, which keeps them on the website but out of the presentation;
+`web: true` shows a project's screenshots in a browser frame instead of phones.
 
 The profile header, About section and certificates are in [`index.html`](index.html).
 

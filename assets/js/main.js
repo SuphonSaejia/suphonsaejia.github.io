@@ -41,6 +41,12 @@
     '  ]\n' +
     '}';
 
+  // Browser-window frame for web projects.
+  function webWindow(name, alt, host) {
+    return '<div class="web-win"><div class="web-win__bar"><i></i><i></i><i></i><span>' + esc(host) + "</span></div>" +
+      '<img src="' + img(name) + '" alt="' + esc(alt) + '" loading="lazy" /></div>';
+  }
+
   function projectCard(p, i) {
     // Card shows 3 phones; the middle one is the hero. cardScreens overrides the order.
     var shots = p.cardScreens || (p.screens || []).slice(0, 3);
@@ -48,8 +54,8 @@
     var alts = shots.map(function (_, k) { return p.title + " screen " + (k + 1); });
     return (
       '<button class="card" type="button" data-open-project="' + p.id + '" style="--tint:' + p.tint + '">' +
-        '<div class="card__media' + (tall ? " card__media--tall" : "") + '">' +
-          phones(shots, alts) +
+        '<div class="card__media' + (tall ? " card__media--tall" : "") + (p.web ? " card__media--web" : "") + '">' +
+          (p.web ? webWindow(p.screens[0], p.title + " home page", p.links && p.links[0] ? p.links[0].label : "") : phones(shots, alts)) +
           '<div class="card__badges">' +
             '<span class="pill">' + esc(p.category) + "</span>" +
             (imageCount(p) ? '<span class="card__count">' + icon("images") + imageCount(p) + "</span>" : "") +
@@ -233,7 +239,9 @@
     var idx = DATA.projects.indexOf(p);
     var labels = p.screenLabels || [];
     var shots = (p.screens || []).map(function (name, i) {
-      return '<figure class="m-shot"><div class="card__phone"><img src="' + img(name) + '" alt="' + esc(p.title + " — " + (labels[i] || "screen " + (i + 1))) + '" /></div>' +
+      var alt = p.title + " — " + (labels[i] || "screen " + (i + 1));
+      return '<figure class="m-shot' + (p.web ? " m-shot--web" : "") + '">' +
+        (p.web ? webWindow(name, alt, p.links && p.links[0] ? p.links[0].label : "") : '<div class="card__phone"><img src="' + img(name) + '" alt="' + esc(alt) + '" /></div>') +
         (labels[i] ? "<figcaption>" + esc(labels[i]) + "</figcaption>" : "") + "</figure>";
     }).join("");
     var board = p.figma
