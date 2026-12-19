@@ -51,6 +51,7 @@ window.PORTFOLIO = {
         "<b>Testing &amp; code quality</b> — set up unit testing for core packages and made legacy modules testable to reduce regressions."
       ],
       screens: ["fwm-1", "fwm-2", "fwm-3", "fwm-4", "fwm-5"],
+      cardScreens: ["fwm-2", "fwm-1", "fwm-3"],
       screenLabels: ["Home", "Search results", "Service", "FastBrief intro", "FastBrief form"],
       figma: "fwm-figma",
       tags: ["Flutter", "Server-Driven UI", "Modular packages", "Dependency Injection", "Unit testing"],

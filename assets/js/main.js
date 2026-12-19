@@ -42,7 +42,8 @@
     '}';
 
   function projectCard(p, i) {
-    var shots = (p.screens || []).slice(0, 3);
+    // Card shows 3 phones; the middle one is the hero. cardScreens overrides the order.
+    var shots = p.cardScreens || (p.screens || []).slice(0, 3);
     var tall = i % 3 === 1;
     var alts = shots.map(function (_, k) { return p.title + " screen " + (k + 1); });
     return (
