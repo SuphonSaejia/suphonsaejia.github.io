@@ -47,7 +47,7 @@ b, strong { font-weight: 700; }
 }
 
 .slide {
-  position: absolute; inset: 0; overflow: hidden; background: #fff;
+  position: absolute; inset: 0; overflow: hidden; background: #fff; color: var(--ink);
   opacity: 0; visibility: hidden; transform: translateX(40px);
   transition: opacity .5s var(--ease), transform .5s var(--ease), visibility 0s linear .5s;
 }
@@ -72,8 +72,7 @@ b, strong { font-weight: 700; }
   display: flex; justify-content: space-between;
   font-size: 15px; font-weight: 600; color: #a3a3a3; pointer-events: none;
 }
-.s-project .s-foot, .s-dive .s-foot { right: 764px; }
-.s-dive .s-foot { color: #6b6b6b; right: 684px; }
+.s-project .s-foot { right: 764px; }
 
 /* Phone mockup */
 .ph {
@@ -203,31 +202,6 @@ b, strong { font-weight: 700; }
 .pj__phones .ph:nth-child(2) { width: 270px; z-index: 2; }
 .pj__phones .ph:nth-child(3) { width: 230px; margin-left: -44px; transform: translateY(50px) rotate(7deg); }
 .pj__media--dark .ph { border-color: #2c2c2e; }
-
-/* ---------- FastBrief deep dive ---------- */
-.s-dive { display: grid; grid-template-columns: 1fr 620px; }
-.dive__text { display: flex; flex-direction: column; justify-content: center; padding: 72px 64px 92px 96px; }
-.dive__text .title { margin: 14px 0 16px; }
-.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 30px; }
-.flow span { padding: 10px 16px; border-radius: 12px; background: #1d1d20; border: 1px solid #2a2a2e; font-size: 17px; font-weight: 600; }
-.flow .ic { font-size: 20px; color: #777; }
-.code { margin-top: 28px; border-radius: 20px; background: #161618; border: 1px solid #26262a; overflow: hidden; }
-.code__head { display: flex; justify-content: space-between; padding: 12px 22px; font-size: 15px; color: #8a8a8a; border-bottom: 1px solid #26262a; }
-.code pre { margin: 0; padding: 20px 22px; font: 18px/1.6 var(--mono); color: #d4d4d4; white-space: pre; }
-.code .k { color: #9cdcfe; }
-.code .s { color: #ce9178; }
-.code .n { color: #b5cea8; }
-.dive__media {
-  position: relative; overflow: hidden;
-  display: flex; align-items: center; justify-content: center; gap: 28px;
-  background: #0568ff;
-}
-.dive__media::before {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(80% 60% at 50% 0%, rgba(255, 255, 255, .3), transparent 70%);
-}
-.dive__media .ph:nth-child(1) { transform: translateY(-30px) rotate(-4deg); }
-.dive__media .ph:nth-child(2) { transform: translateY(30px) rotate(4deg); }
 
 /* ---------- Internal apps ---------- */
 .s-internal { padding: 88px 96px 96px; }

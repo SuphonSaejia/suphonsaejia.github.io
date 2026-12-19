@@ -140,30 +140,6 @@
       { style: "--tint:" + p.tint });
   }
 
-  function fastBrief() {
-    var p = byId("fastwork-marketplace");
-    var code =
-      "{\n" +
-      '  <span class="k">"type"</span>: <span class="s">"form"</span>,\n' +
-      '  <span class="k">"fields"</span>: [\n' +
-      '    { <span class="k">"type"</span>: <span class="s">"text"</span>,   <span class="k">"key"</span>: <span class="s">"title"</span> },\n' +
-      '    { <span class="k">"type"</span>: <span class="s">"select"</span>, <span class="k">"key"</span>: <span class="s">"budget"</span> },\n' +
-      '    { <span class="k">"type"</span>: <span class="s">"upload"</span>, <span class="k">"max"</span>: <span class="n">5</span> }\n' +
-      "  ]\n" +
-      "}";
-    var arrow = icon("right");
-    return slide("dive", "Deep dive: FastBrief",
-      '<div class="dive__text">' +
-        '<p class="eyebrow">Deep dive · Fastwork Marketplace</p>' +
-        '<h2 class="title">FastBrief</h2>' +
-        '<p class="lead">A JSON-driven <b>Server-Driven UI</b> form engine: the server controls the form, so new forms ship <b>without a new app release</b>.</p>' +
-        '<div class="flow"><span>Server JSON</span>' + arrow + "<span>Schema parser</span>" + arrow + "<span>Widget registry</span>" + arrow + "<span>Native Flutter UI</span></div>" +
-        '<div class="code"><div class="code__head"><span>brief.json</span><span>simplified example</span></div><pre>' + code + "</pre></div>" +
-      "</div>" +
-      '<div class="dive__media">' + phone("fwm-4", "FastBrief intro screen") + phone("fwm-5", "FastBrief form screen") + "</div>",
-      { dark: true, style: "--tint:" + p.tint });
-  }
-
   function internal() {
     return slide("internal", "Internal applications",
       '<p class="eyebrow">Internal applications</p>' +
@@ -241,10 +217,7 @@
 
   function buildSlides() {
     var list = [cover(), glance(), journey()];
-    PROJECT_ORDER.map(byId).filter(Boolean).forEach(function (p) {
-      list.push(projectSlide(p));
-      if (p.id === "fastwork-marketplace") list.push(fastBrief());
-    });
+    PROJECT_ORDER.map(byId).filter(Boolean).forEach(function (p) { list.push(projectSlide(p)); });
     list.push(internal(), skills(), education(), thanks());
     return list;
   }
