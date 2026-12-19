@@ -88,45 +88,6 @@
     grid.innerHTML = buckets.map(function (b) { return '<div class="masonry__col">' + b.join("") + "</div>"; }).join("");
   }
 
-  /* ---------------- Side projects ---------------- */
-
-  function sideMedia(s) {
-    var m = s.media || {};
-    var inner = "";
-    if (m.type === "phones") {
-      inner = phones(m.screens, m.screens.map(function (_, k) { return s.title + " screen " + (k + 1); }));
-    } else if (m.type === "web") {
-      inner = '<div class="sp__window"><div class="sp__bar"><i></i><i></i><i></i><span>' + esc(m.host) + "</span></div>" +
-        '<img src="' + img(m.shot) + '" alt="' + esc(s.title) + ' home page" loading="lazy" /></div>';
-    } else if (m.type === "code") {
-      inner = '<div class="sp__window sp__window--code"><div class="m-code__head"><span>' + esc(m.file) + "</span><span>Dart</span></div>" +
-        '<pre class="code">' + m.code + "</pre></div>";
-    }
-    return '<div class="sp__media sp__media--' + m.type + '" style="--tint:' + s.tint + '">' + inner +
-      '<span class="pill sp__pill">' + esc(s.label) + "</span></div>";
-  }
-
-  function renderSideProjects() {
-    var el = $("#sp-grid");
-    var list = DATA.sideProjects || [];
-    if (!el) return;
-    if (!list.length) { $("#side-projects").hidden = true; return; }
-    el.innerHTML = list.map(function (s) {
-      var links = (s.links || []).map(function (l) {
-        return '<a class="btn btn--line btn--sm" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + icon(l.icon || "external") + esc(l.label) + "</a>";
-      }).join("");
-      return '<article class="sp" id="side-' + s.id + '">' + sideMedia(s) +
-        '<div class="sp__body">' +
-          '<div class="sp__head"><img class="sp__icon" src="' + img(s.icon) + '" alt="" width="40" height="40" loading="lazy" />' +
-            '<div><h3 class="sp__title">' + esc(s.title) + '</h3><p class="sp__sub">' + esc(s.subtitle) + "</p></div></div>" +
-          '<p class="sp__summary">' + esc(s.summary) + "</p>" +
-          '<ul class="sp__list">' + s.highlights.map(function (h) { return "<li>" + h + "</li>"; }).join("") + "</ul>" +
-          '<div class="m-tags sp__tags">' + (s.tags || []).map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("") + "</div>" +
-          (links ? '<div class="sp__links">' + links + "</div>" : "") +
-        "</div></article>";
-    }).join("");
-  }
-
   // App icon when we have one, otherwise a swatch in the app's main colour.
   function appIcon(p, cls) {
     if (p.icon) return '<img class="' + cls + ' is-icon" src="' + img(p.icon) + '" alt="" width="34" height="34" />';
@@ -477,7 +438,6 @@
 
   buildCards();
   renderSide();
-  renderSideProjects();
   renderTimeline();
   renderSkills();
   var yr = $("#year");
