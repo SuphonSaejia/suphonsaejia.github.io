@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Suphon Saejia · Mobile Developer (Flutter)</title>
+  <meta name="description" content="Portfolio of Suphon Saejia — Software Engineer (Flutter) with 6+ years building scalable mobile apps: Fastwork.com, Oho Chat, GO by Krungsri Auto, GB Wallet, SantaPay." />
+  <meta name="theme-color" content="#171717" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Suphon Saejia · Mobile Developer (Flutter)" />
+  <meta property="og:description" content="6+ years building scalable Flutter apps — Server-Driven UI, Clean Architecture, hybrid native integration and CI/CD." />
+  <meta property="og:image" content="https://suphonsaejia.github.io/assets/img/avatar.jpg" />
+  <meta property="og:url" content="https://suphonsaejia.github.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171717'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sarabun:wght@700&family=Prompt:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="13.5" rx="2.5"/><path d="M8.5 7V5.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V7M2.5 13h19"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s7-6.1 7-11.5a7 7 0 0 0-14 0c0 5.4 7 11.5 7 11.5z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 9.5 12 4.5 2 9.5l10 5 10-5z"/><path d="M6 11.5v5c3.5 2.5 8.5 2.5 12 0v-5M22 9.5v6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14 21 3M20 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.9 7 22l5-3 5 3-1.5-8.1"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2.5 9.5 5-9.5 5-9.5-5 9.5-5z"/><path d="m2.5 12 9.5 5 9.5-5M2.5 16.5l9.5 5 9.5-5"/></symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></symbol>
+      <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></symbol>
+      <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8z"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Announcement bar -->
+  <div class="announce" id="announce">
+    <span class="announce__tag">Now</span>
+    <span class="announce__text">Building the new <b>Fastwork.com</b> mobile app</span>
+    <button class="announce__link" type="button" data-open-project="fastwork">See project <svg class="ic"><use href="#i-arrow"/></svg></button>
+    <button class="announce__close" type="button" aria-label="Dismiss" data-dismiss-announce><svg class="ic"><use href="#i-x"/></svg></button>
+  </div>
+
+  <div class="app">
+    <!-- Left rail (desktop) / bottom bar (mobile) -->
+    <aside class="rail" aria-label="Main navigation">
+      <a class="rail__logo" href="#portfolio" aria-label="Home">
+        <span class="mono">SS</span>
+      </a>
+      <nav class="rail__nav">
+        <a class="rail__item" href="#portfolio" data-nav="portfolio"><svg class="ic"><use href="#i-grid"/></svg><span>Portfolio</span></a>
+        <a class="rail__item" href="#experience" data-nav="experience"><svg class="ic"><use href="#i-briefcase"/></svg><span>Experience</span></a>
+        <a class="rail__item" href="#skills" data-nav="skills"><svg class="ic"><use href="#i-code"/></svg><span>Skills</span></a>
+        <a class="rail__item" href="#about" data-nav="about"><svg class="ic"><use href="#i-user"/></svg><span>About</span></a>
+      </nav>
+      <div class="rail__bottom">
+        <a class="rail__item" href="https://github.com/SuphonSaejia" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg><span>GitHub</span></a>
+      </div>
+    </aside>
+
+    <main class="shell" id="top">
+      <!-- Breadcrumb -->
+      <div class="crumbs">
+        <div class="crumbs__path">
+          <span class="mono mono--sm">SS</span>
+          <svg class="ic ic--xs"><use href="#i-right"/></svg>
+          <span>suphon</span>
+        </div>
+        <button class="icon-btn" type="button" data-copy-email aria-label="Copy email address" title="Copy email">
+          <svg class="ic"><use href="#i-mail"/></svg>
+        </button>
+      </div>
+
+      <!-- Profile hero -->
+      <section class="hero">
+        <div class="identity">
+          <div class="identity__head">
+            <img class="avatar" src="assets/img/avatar.jpg" alt="Suphon Saejia" width="88" height="88" />
+            <div>
+              <h1 class="name">Suphon Saejia</h1>
+              <p class="handle">@suphon.dev <span class="dot">•</span> <b>Mobile Developer</b> (Flutter)</p>
+            </div>
+          </div>
+
+          <p class="bio" id="bio">
+            Software Engineer with <b>6+ years</b> building scalable mobile apps and <b>hybrid native integration</b> (iOS/Android).
+            I work with <b>Clean Architecture</b>, mobile performance optimization and automated <b>CI/CD</b>, and I’ve built
+            high-performance Search &amp; Discovery, <b>Server-Driven UI</b> and modular engineering solutions across consumer,
+            Fintech and enterprise products.
+          </p>
+
+          <ul class="meta">
+            <li><svg class="ic"><use href="#i-briefcase"/></svg>Software Engineer II at Fastwork</li>
+            <li><svg class="ic"><use href="#i-pin"/></svg>Bangkok, Thailand</li>
+            <li><svg class="ic"><use href="#i-cap"/></svg>Computer Engineering, KMITL</li>
+          </ul>
+
+          <div class="badges">
+            <div class="stack" title="Tech stack">
+              <span class="stack__icon"><img src="https://cdn.simpleicons.org/flutter/02569B" alt="Flutter" width="20" height="20" loading="lazy" /></span>
+              <span class="stack__icon"><img src="https://cdn.simpleicons.org/dart/0175C2" alt="Dart" width="20" height="20" loading="lazy" /></span>
+              <span class="stack__icon"><img src="https://cdn.simpleicons.org/swift/F05138" alt="Swift" width="20" height="20" loading="lazy" /></span>
+              <span class="stack__icon"><img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin" width="20" height="20" loading="lazy" /></span>
+              <button class="stack__more" type="button" data-goto="skills">+20</button>
+            </div>
+            <div class="stack">
+              <a class="stack__icon" href="https://github.com/SuphonSaejia" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+              <a class="stack__icon" href="mailto:suphon.dev@gmail.com" aria-label="Email"><svg class="ic"><use href="#i-mail"/></svg></a>
+            </div>
+          </div>
+
+          <dl class="stats">
+            <div><dt>6+</dt><dd>Years</dd></div>
+            <div><dt>7</dt><dd>Apps built</dd></div>
+            <div><dt>4</dt><dd>Companies</dd></div>
+            <div><dt>4 mo</dt><dd>Full app build</dd></div>
+          </dl>
+
+          <div class="cta">
+            <a class="btn btn--dark" href="mailto:suphon.dev@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Contact me</a>
+            <button class="btn btn--line" type="button" data-goto="experience"><svg class="ic"><use href="#i-briefcase"/></svg>Experience</button>
+          </div>
+        </div>
+
+        <div class="cover">
+          <div class="showcase" aria-label="App showcase">
+            <div class="showcase__glow"></div>
+            <button class="phone phone--l" type="button" data-open-project="oho-chat" aria-label="Open Oho Chat"><img src="assets/img/oho-1.jpg" alt="Oho Chat inbox" /></button>
+            <button class="phone phone--c" type="button" data-open-project="fastwork" aria-label="Open Fastwork.com"><img src="assets/img/fw-1.jpg" alt="Fastwork.com Explore screen" /></button>
+            <button class="phone phone--r" type="button" data-open-project="go-krungsri" aria-label="Open GO by Krungsri Auto"><img src="assets/img/go-1.jpg" alt="GO by Krungsri Auto home screen" /></button>
+            <div class="showcase__caption">
+              <span class="pill pill--glass">Marketplace</span>
+              <span class="pill pill--glass">Fintech</span>
+              <span class="pill pill--glass">SaaS</span>
+              <span class="pill pill--glass">Automotive</span>
+              <span class="pill pill--glass">E-commerce</span>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="chip chip--wide">Flutter · Dart · Swift · Kotlin</span>
+            <span class="chip"><svg class="ic"><use href="#i-layers"/></svg>Clean Architecture</span>
+            <span class="chip"><svg class="ic"><use href="#i-spark"/></svg>Server-Driven UI</span>
+            <span class="chip"><svg class="ic"><use href="#i-rocket"/></svg>CI/CD</span>
+            <button class="chip chip--more" type="button" data-goto="skills">+16</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tabs -->
+      <div class="tabs-wrap" id="tabs">
+        <div class="tabs" role="tablist" aria-label="Sections">
+          <button class="tab" role="tab" id="tab-portfolio" aria-controls="portfolio" data-tab="portfolio">Portfolio</button>
+          <button class="tab" role="tab" id="tab-experience" aria-controls="experience" data-tab="experience">Experience</button>
+          <button class="tab" role="tab" id="tab-skills" aria-controls="skills" data-tab="skills">Skills</button>
+          <button class="tab" role="tab" id="tab-about" aria-controls="about" data-tab="about">About</button>
+        </div>
+      </div>
+
+      <!-- Portfolio -->
+      <section class="panel" id="portfolio" role="tabpanel" aria-labelledby="tab-portfolio">
+        <div class="portfolio">
+          <div class="masonry" id="project-grid"></div>
+          <aside class="side">
+            <div class="side__head">
+              <h2>Experience</h2>
+              <button class="link" type="button" data-goto="experience">View all</button>
+            </div>
+            <div class="side__list" id="side-experience"></div>
+
+            <div class="contact-card">
+              <p class="contact-card__eyebrow">Let’s work together</p>
+              <p class="contact-card__title">Open to talk about mobile engineering roles</p>
+              <a class="btn btn--light" href="mailto:suphon.dev@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>suphon.dev@gmail.com</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="panel" id="experience" role="tabpanel" aria-labelledby="tab-experience">
+        <div class="section-head">
+          <h2>Work experience</h2>
+          <p>6+ years across marketplace, SaaS, automotive finance, fintech and e-commerce.</p>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <!-- Skills -->
+      <section class="panel" id="skills" role="tabpanel" aria-labelledby="tab-skills">
+        <div class="section-head">
+          <h2>Technical skills</h2>
+          <p>What I use day to day to ship fast, stable mobile apps.</p>
+        </div>
+        <div class="skill-grid" id="skill-grid"></div>
+
+        <div class="toolbelt">
+          <span class="toolbelt__label">Toolbelt</span>
+          <div class="toolbelt__icons">
+            <span title="Flutter"><img src="https://cdn.simpleicons.org/flutter/02569B" alt="Flutter" loading="lazy" /></span>
+            <span title="Dart"><img src="https://cdn.simpleicons.org/dart/0175C2" alt="Dart" loading="lazy" /></span>
+            <span title="Swift"><img src="https://cdn.simpleicons.org/swift/F05138" alt="Swift" loading="lazy" /></span>
+            <span title="Kotlin"><img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin" loading="lazy" /></span>
+            <span title="Android"><img src="https://cdn.simpleicons.org/android/3DDC84" alt="Android" loading="lazy" /></span>
+            <span title="iOS"><img src="https://cdn.simpleicons.org/apple/000000" alt="Apple" loading="lazy" /></span>
+            <span title="Firebase"><img src="https://cdn.simpleicons.org/firebase/DD2C00" alt="Firebase" loading="lazy" /></span>
+            <span title="GitLab"><img src="https://cdn.simpleicons.org/gitlab/FC6D26" alt="GitLab" loading="lazy" /></span>
+            <span title="Fastlane"><img src="https://cdn.simpleicons.org/fastlane/00F200" alt="Fastlane" loading="lazy" /></span>
+            <span title="GitHub"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" loading="lazy" /></span>
+            <span title="Postman"><img src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman" loading="lazy" /></span>
+            <span title="Sourcetree"><img src="https://cdn.simpleicons.org/sourcetree/0052CC" alt="Sourcetree" loading="lazy" /></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="panel" id="about" role="tabpanel" aria-labelledby="tab-about">
+        <div class="about">
+          <div class="about__main">
+            <div class="intro-card">
+              <img class="intro-card__photo" src="assets/img/portrait.jpg" alt="Suphon Saejia" loading="lazy" />
+              <div class="intro-card__body">
+                <p class="eyebrow">Hello, I’m Suphon 👋</p>
+                <h2>I build mobile apps that are fast, stable and easy to grow.</h2>
+                <p>
+                  I’m a Flutter engineer who enjoys the parts of mobile that users never see but always feel — smooth lists,
+                  quick start-up, apps that don’t crash and releases that ship without drama. Most recently I built the new
+                  Fastwork.com app from scratch in four months and designed FastBrief, a server-driven form engine.
+                </p>
+                <p>
+                  Before that I scaled Oho Chat’s real-time chat app, embedded Flutter into the native GO by Krungsri Auto
+                  apps, and delivered fintech and e-commerce apps at Natachat.
+                </p>
+                <div class="cta">
+                  <a class="btn btn--dark" href="mailto:suphon.dev@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Contact me</a>
+                  <a class="btn btn--line" href="https://github.com/SuphonSaejia" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="sub">Certifications</h3>
+            <div class="certs">
+              <button class="cert" type="button" data-lightbox>
+                <div class="cert__img cert__img--ncsa">
+                  <img src="assets/img/cert-ncsa.jpg" alt="NCSA Cybersecurity Professional Course certificate" loading="lazy" />
+                  <span class="ncsa-name">สุพล แซเจี่ย</span>
+                  <span class="ncsa-date">3 ธันวาคม พ.ศ. 2568</span>
+                  <img class="ncsa-qr" src="assets/img/cert-ncsa-qr.svg" alt="" loading="lazy" />
+                  <span class="ncsa-id">1075369971SS</span>
+                </div>
+                <div class="cert__body">
+                  <span class="cert__year">2025</span>
+                  <strong>Cybersecurity Professional Course (Advanced Level)</strong>
+                  <span>National Cyber Security Agency (NCSA)</span>
+                </div>
+              </button>
+              <button class="cert" type="button" data-lightbox>
+                <div class="cert__img cert__img--alison">
+                  <img src="assets/img/cert-alison.jpg" alt="Alison certificate — Introduction to Mobile App Development With Flutter" loading="lazy" />
+                </div>
+                <div class="cert__body">
+                  <span class="cert__year">2023</span>
+                  <strong>Introduction to Mobile App Development With Flutter</strong>
+                  <span>Alison · CPD Certified</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <aside class="about__side">
+            <div class="edu-card">
+              <img src="assets/img/graduation.jpg" alt="Graduation at KMITL" loading="lazy" />
+              <div class="edu-card__body">
+                <p class="eyebrow"><svg class="ic"><use href="#i-cap"/></svg>Education</p>
+                <strong>King Mongkut’s Institute of Technology Ladkrabang</strong>
+                <span>Bachelor’s Degree in Computer Engineering</span>
+                <span class="muted">Faculty of Industrial Education and Technology</span>
+                <div class="edu-card__gpa"><b>3.41</b> GPA <span class="dot">•</span> Second Class Honors</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__cta">
+          <h2>Let’s work together</h2>
+          <p>Thanks for taking the time to look through my work.</p>
+          <div class="cta cta--center">
+            <a class="btn btn--light" href="mailto:suphon.dev@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>suphon.dev@gmail.com</a>
+            <a class="btn btn--ghost" href="https://github.com/SuphonSaejia" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg>GitHub</a>
+          </div>
+        </div>
+        <p class="footer__note">© <span id="year">2026</span> Suphon Saejia · Bangkok, Thailand</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Project detail dialog -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__inner" id="modal-content"></div>
+  </dialog>
+
+  <!-- Certificate lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Certificate">
+    <button class="icon-btn lightbox__close" type="button" data-lightbox-close aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button>
+    <div class="lightbox__stage" id="lightbox-stage"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
