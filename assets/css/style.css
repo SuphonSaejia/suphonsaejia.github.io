@@ -397,6 +397,7 @@ a.stack__icon:hover { background: var(--soft); }
 .contact-card__eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: #a3a3a3; font-weight: 600; }
 .contact-card__title { margin: 6px 0 16px; font-size: 18px; font-weight: 700; line-height: 1.35; }
 .contact-card .btn { font-size: 14px; }
+.contact-card__actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* Experience timeline */
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
